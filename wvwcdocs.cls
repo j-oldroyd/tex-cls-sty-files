@@ -238,6 +238,13 @@
         Refname={Corollary, Corollaries}
     ]
 
+    \renewkeytheorem{lemma}[%
+        style=plain,
+        sibling=theorem,
+        refname={Lemma, Lemmas},
+        Refname={Lemma, Lemmas}
+    ]
+
     \renewkeytheoremstyle{definition}{%
         tcolorbox={colback=definition-color!5!white, colframe=definition-color, fonttitle=\bfseries},
         inherit-style=definition,
